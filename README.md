@@ -14,7 +14,7 @@ Soy ingeniero en computación e informática de la Universidad Andrés Bello. Me
 
 Fue mi proyecto de título. No le dije cómo jugar: mira la pantalla, prueba, se equivoca y va aprendiendo qué le funciona. En la evaluación final pasó el nivel 34 de 50 veces. Un programa con reglas fijas lo intentó 3.000 veces y no lo pasó nunca.
 
-Lo hice con Python y PyTorch (Deep Q-Network).
+Lo hice con Python y PyTorch (Deep Q-Network). [Aquí está el código](https://github.com/IgnacioZanaHopp/agente-mario), con el modelo listo para verlo jugar.
 
 ## Ohralia
 
